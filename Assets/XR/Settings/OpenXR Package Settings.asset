@@ -145,6 +145,26 @@ MonoBehaviour:
   company: Unity
   priority: 0
   required: 0
+--- !u!114 &-3508795817390603583
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b213d3e3c7f3109449eb46a4c8ee42f0, type: 3}
+  m_Name: XrPerformanceSettingsFeature WebGL
+  m_EditorClassIdentifier: 
+  m_enabled: 0
+  nameUi: XR Performance Settings
+  version: 1.0.0
+  featureIdInternal: com.unity.openxr.feature.extension.performance_settings
+  openxrExtensionStrings: XR_EXT_performance_settings
+  company: Unity
+  priority: 0
+  required: 0
 --- !u!114 &-2656573822630901884
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -185,6 +205,30 @@ MonoBehaviour:
   company: Unity
   priority: 0
   required: 0
+--- !u!114 &-422386510392376357
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5a1f07dc5afe854f9f12a4194aca3fb, type: 3}
+  m_Name: WebGL
+  m_EditorClassIdentifier: 
+  features:
+  - {fileID: -3508795817390603583}
+  m_renderMode: 1
+  m_latencyOptimization: 0
+  m_autoColorSubmissionMode: 1
+  m_colorSubmissionModes:
+    m_List: 00000000
+  m_depthSubmissionMode: 0
+  m_spacewarpMotionVectorTextureFormat: 0
+  m_optimizeBufferDiscards: 0
+  m_symmetricProjection: 0
+  m_foveatedRenderingApi: 0
 --- !u!114 &-335199833392849062
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -230,9 +274,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9f0ebc320a151d3408ea1e9fce54d40e, type: 3}
   m_Name: OpenXR Package Settings
   m_EditorClassIdentifier: 
-  Keys: 01000000
+  Keys: 010000000d000000
   Values:
   - {fileID: 8855041325912974497}
+  - {fileID: -422386510392376357}
 --- !u!114 &35829199104973261
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -466,26 +511,26 @@ MonoBehaviour:
   m_Name: Standalone
   m_EditorClassIdentifier: 
   features:
-  - {fileID: -6968694752240483871}
-  - {fileID: -6503479283753555531}
   - {fileID: 7118270699093694706}
   - {fileID: -335199833392849062}
+  - {fileID: -8509755898694293186}
+  - {fileID: -8213427304647127019}
+  - {fileID: 3168480391877112624}
   - {fileID: 3331006834192091037}
+  - {fileID: -3985807117190281279}
+  - {fileID: -1983405013115906876}
+  - {fileID: 7214178908719850644}
+  - {fileID: 1116265403072556560}
+  - {fileID: 8715708689346384541}
   - {fileID: -8497773074539489204}
   - {fileID: 1587253028020458980}
-  - {fileID: 2470439272134517536}
-  - {fileID: -1983405013115906876}
-  - {fileID: 3168480391877112624}
   - {fileID: -6728898679335907144}
-  - {fileID: 8715708689346384541}
-  - {fileID: -8509755898694293186}
-  - {fileID: 7214178908719850644}
-  - {fileID: 1896555502604669945}
+  - {fileID: -6503479283753555531}
   - {fileID: 4312772794899472060}
+  - {fileID: 2470439272134517536}
+  - {fileID: -6968694752240483871}
   - {fileID: 35829199104973261}
-  - {fileID: -3985807117190281279}
-  - {fileID: -8213427304647127019}
-  - {fileID: 1116265403072556560}
+  - {fileID: 1896555502604669945}
   - {fileID: -2656573822630901884}
   m_renderMode: 1
   m_latencyOptimization: 0

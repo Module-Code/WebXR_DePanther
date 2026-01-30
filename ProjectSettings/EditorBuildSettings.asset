@@ -5,11 +5,15 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Samples/WebXR Interactions/0.22.0/Sample Scene/Scenes/Desert.unity
+    guid: 85380d4847db7b74a850284461349c36
   m_configObjects:
     WebXR.Settings: {fileID: 11400000, guid: 90e0d0366d81f464dacedf8e8d50a72f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 877d3b9590aea8048b6a267ea51d0a7c, type: 2}
     com.unity.xr.openxr.settings4: {fileID: 11400000, guid: d9b66e2bd61e0c348a6bf89372fd260f, type: 2}
   m_UseUCBPForAssetBundles: 0
